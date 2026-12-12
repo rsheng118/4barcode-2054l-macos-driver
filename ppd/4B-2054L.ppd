@@ -1,0 +1,141 @@
+*PPD-Adobe: "4.3"
+*% SPDX-License-Identifier: MIT
+*FormatVersion: "4.3"
+*FileVersion: "0.1.0"
+*LanguageVersion: English
+*LanguageEncoding: ISOLatin1
+*PCFileName: "4B2054L.PPD"
+*Manufacturer: "4BARCODE"
+*Product: "(4B-2054L)"
+*ModelName: "4BARCODE 4B-2054L"
+*ShortNickName: "4B-2054L Native"
+*NickName: "4BARCODE 4B-2054L / Vretti 420B Native 0.1.0"
+*1284DeviceID: "MFG:4BARCODE;MDL:4B-2054L;CLS:PRINTER;"
+*PSVersion: "(3010.000) 550"
+*LanguageLevel: "3"
+*ColorDevice: False
+*DefaultColorSpace: Gray
+*FileSystem: False
+*Throughput: "4"
+*LandscapeOrientation: Plus90
+*cupsVersion: 2.0
+*cupsManualCopies: False
+*cupsFilter: "application/vnd.cups-raster 0 /Library/Printers/4Barcode2054L/Filter/rasterto2054l"
+*cupsLanguages: "en"
+*cupsSNMPSupplies: False
+*MaxMediaWidth: "306.14"
+*MaxMediaHeight: "6480"
+*HWMargins: 0 0 0 0
+*CustomPageSize True: "pop pop pop <</PageSize[5 -2 roll]/ImagingBBox null>>setpagedevice"
+*ParamCustomPageSize Width: 1 points 1 306.14
+*ParamCustomPageSize Height: 2 points 1 6480
+*ParamCustomPageSize WidthOffset: 3 points 0 0
+*ParamCustomPageSize HeightOffset: 4 points 0 0
+*ParamCustomPageSize Orientation: 5 int 0 0
+*RequiresPageRegion All: True
+
+*OpenUI *PageSize/Page Size: PickOne
+*OrderDependency: 10 AnySetup *PageSize
+*DefaultPageSize: 4x6.Fullbleed
+*PageSize 2x4.Fullbleed/2 x 4 inches: "<</PageSize[144 288]/ImagingBBox null>>setpagedevice"
+*PageSize 4x4.Fullbleed/4 x 4 inches: "<</PageSize[288 288]/ImagingBBox null>>setpagedevice"
+*PageSize 4x6.Fullbleed/4 x 6 inches: "<</PageSize[288 432]/ImagingBBox null>>setpagedevice"
+*CloseUI: *PageSize
+*OpenUI *PageRegion/Page Size: PickOne
+*OrderDependency: 10 AnySetup *PageRegion
+*DefaultPageRegion: 4x6.Fullbleed
+*PageRegion 2x4.Fullbleed/2 x 4 inches: "<</PageSize[144 288]/ImagingBBox null>>setpagedevice"
+*PageRegion 4x4.Fullbleed/4 x 4 inches: "<</PageSize[288 288]/ImagingBBox null>>setpagedevice"
+*PageRegion 4x6.Fullbleed/4 x 6 inches: "<</PageSize[288 432]/ImagingBBox null>>setpagedevice"
+*CloseUI: *PageRegion
+*DefaultImageableArea: 4x6.Fullbleed
+*ImageableArea 2x4.Fullbleed: "0 0 144 288"
+*ImageableArea 4x4.Fullbleed: "0 0 288 288"
+*ImageableArea 4x6.Fullbleed: "0 0 288 432"
+*DefaultPaperDimension: 4x6.Fullbleed
+*PaperDimension 2x4.Fullbleed: "144 288"
+*PaperDimension 4x4.Fullbleed: "288 288"
+*PaperDimension 4x6.Fullbleed: "288 432"
+
+*OpenUI *Resolution/Resolution: PickOne
+*OrderDependency: 30 AnySetup *Resolution
+*DefaultResolution: 203dpi
+*Resolution 203dpi/203 dpi: "<</HWResolution[203 203]/cupsBitsPerColor 8/cupsBitsPerPixel 8/cupsColorOrder 0/cupsColorSpace 3>>setpagedevice"
+*CloseUI: *Resolution
+
+*OpenGroup: Media/Media
+*OpenUI *PaperType/Media Tracking: PickOne
+*DefaultPaperType: LabelGaps
+*PaperType LabelGaps/Labels with gaps: ""
+*PaperType LabelMark/Labels with black marks: ""
+*PaperType Continue/Continuous media: ""
+*CloseUI: *PaperType
+*OpenUI *GapsHeight/Gap or Mark Height: PickOne
+*DefaultGapsHeight: 3
+*GapsHeight 0/0 mm: ""
+*GapsHeight 1/1 mm: ""
+*GapsHeight 2/2 mm: ""
+*GapsHeight 3/3 mm: ""
+*GapsHeight 4/4 mm: ""
+*GapsHeight 5/5 mm: ""
+*GapsHeight 6/6 mm: ""
+*GapsHeight 7/7 mm: ""
+*GapsHeight 8/8 mm: ""
+*GapsHeight 9/9 mm: ""
+*GapsHeight 10/10 mm: ""
+*CloseUI: *GapsHeight
+*CloseGroup: Media
+
+*OpenGroup: Quality/Quality
+*OpenUI *PrintSpeed/Print Speed: PickOne
+*DefaultPrintSpeed: 4
+*PrintSpeed 2/2 inches per second: ""
+*PrintSpeed 3/3 inches per second: ""
+*PrintSpeed 4/4 inches per second: ""
+*PrintSpeed 5/5 inches per second: ""
+*PrintSpeed 6/6 inches per second: ""
+*CloseUI: *PrintSpeed
+*OpenUI *Darkness/Density: PickOne
+*DefaultDarkness: 8
+*Darkness 0/0: ""
+*Darkness 1/1: ""
+*Darkness 2/2: ""
+*Darkness 3/3: ""
+*Darkness 4/4: ""
+*Darkness 5/5: ""
+*Darkness 6/6: ""
+*Darkness 7/7: ""
+*Darkness 8/8: ""
+*Darkness 9/9: ""
+*Darkness 10/10: ""
+*Darkness 11/11: ""
+*Darkness 12/12: ""
+*Darkness 13/13: ""
+*Darkness 14/14: ""
+*Darkness 15/15: ""
+*CloseUI: *Darkness
+*OpenUI *HalftoneType/Halftone: PickOne
+*DefaultHalftoneType: None
+*HalftoneType None/Threshold (text and barcodes): ""
+*HalftoneType Ordered/Ordered: ""
+*HalftoneType FloydSteinberg/Floyd-Steinberg: ""
+*CloseUI: *HalftoneType
+*CloseGroup: Quality
+
+*OpenGroup: Effects/Effects
+*OpenUI *Origin/Image Orientation: PickOne
+*DefaultOrigin: Default
+*Origin Default/Normal: ""
+*Origin Rotation180/Rotate 180 degrees: ""
+*CloseUI: *Origin
+*OpenUI *MirrorImage/Mirror Image: Boolean
+*DefaultMirrorImage: False
+*MirrorImage False/No: ""
+*MirrorImage True/Yes: ""
+*CloseUI: *MirrorImage
+*OpenUI *NegativeImage/Negative Image: Boolean
+*DefaultNegativeImage: False
+*NegativeImage False/No: ""
+*NegativeImage True/Yes: ""
+*CloseUI: *NegativeImage
+*CloseGroup: Effects
